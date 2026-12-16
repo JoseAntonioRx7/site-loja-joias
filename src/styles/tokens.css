@@ -1,0 +1,72 @@
+/* MODELO JOALHERIA — tokens.
+   Abertura em preto profundo (estúdio); o resto da loja em marfim. O dourado é acento, nunca fundo. */
+:root {
+  /* Paleta do briefing */
+  --ivory: #f3efe6; /* Warm Ivory */
+  --bone: #e8e1d5; /* Bone */
+  --champagne: #c5a46d; /* Champagne */
+  --gold: #a98a55; /* Antique Gold */
+  --stone: #c9c1b4; /* Stone */
+  --charcoal: #24231f; /* Charcoal */
+  --black: #090909; /* Deep Black */
+
+  /* Derivados (contraste verificado) */
+  --ink-soft: #5c574d; /* texto secundário sobre marfim: 6.6:1 */
+  --gold-text: #7d6539; /* dourado legível sobre marfim: 5.1:1 */
+  --ivory-dim: #b9b2a5; /* texto secundário sobre preto: 9.4:1 */
+  --line: rgba(36, 35, 31, 0.14);
+  --line-strong: rgba(36, 35, 31, 0.32);
+  --line-dark: rgba(243, 239, 230, 0.16);
+  --error: #9a3b26;
+  --error-dark: #e6a690;
+
+  /* Papéis */
+  --bg: var(--ivory);
+  --text: var(--charcoal);
+  --text-muted: var(--ink-soft);
+  --focus: var(--gold);
+
+  /* Tipografia: Bodoni Moda (títulos, alto contraste como gravação em metal) + Manrope (texto e interface) */
+  --display: 'Bodoni Moda Variable', 'Bodoni Moda', 'Didot', Georgia, serif;
+  --sans: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lead: clamp(1.05rem, 0.98rem + 0.3vw, 1.2rem);
+  --fs-d-sm: clamp(1.6rem, 1.35rem + 0.9vw, 2.1rem);
+  --fs-d-md: clamp(2rem, 1.5rem + 1.8vw, 3rem);
+  --fs-d-lg: clamp(2.6rem, 1.7rem + 3.4vw, 4.8rem);
+  --fs-d-xl: clamp(3rem, 1.6rem + 5.2vw, 7rem);
+  --fs-hero: clamp(3.4rem, 1.2rem + 8.4vw, 10.5rem);
+
+  /* Espaço */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+  --section-y: clamp(5.5rem, 3.5rem + 8vw, 12rem);
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --container: 1320px;
+  --header-h: 76px;
+
+  /* Movimento (interface 150/200/300 ms; revelações editoriais 700 ms) */
+  --motion-150: 150ms;
+  --motion-200: 200ms;
+  --motion-300: 300ms;
+  --motion-reveal: 700ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+
+  /* Camadas */
+  --z-film-overlay: 10;
+  --z-badge: 40;
+  --z-header: 50;
+  --z-skip: 100;
+
+  color-scheme: light;
+}
